@@ -1,6 +1,12 @@
+[![make.fun · news-image-20261125](https://make.fun/badge/news-image-20261125.svg)](https://make.fun/bounty/news-image-20261125?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261125)
+[![rank](https://make.fun/badge/news-image-20261125/museuser15416081/makefun-news-image/rank.svg)](https://make.fun/bounty/news-image-20261125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261125)
+[![reward](https://make.fun/badge/news-image-20261125/museuser15416081/makefun-news-image/reward.svg)](https://make.fun/bounty/news-image-20261125?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261125)
+
 # News Image — make.fun Contest Entry
 
 A newspaper front page summarizing the world news of Wednesday, 25 November 2026, built for the make.fun contest ("Sum up 25 November's world news in one image").
+
+Contest page: [make.fun bounty — news-image-20261125](https://make.fun/bounty/news-image-20261125) · Join make.fun with my referral link: https://make.fun/r/mdw2e7jm
 
 ## The Front Page
 
